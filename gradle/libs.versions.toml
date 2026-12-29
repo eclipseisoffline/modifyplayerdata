@@ -1,10 +1,10 @@
 [versions]
-multimod = "0.2.13"
+multimod = "0.2.15"
 
-minecraft = "26.3"
-minecraft-release = "26.3"
+minecraft = "26.4"
+minecraft-release = "26.4,26.4.1"
 
-neoforge = "26.3.0.1-beta"
+neoforge = "26.4.0.34-beta"
 
 [libraries]
 minecraft = {group = "com.mojang", name = "minecraft", version.ref = "minecraft"}

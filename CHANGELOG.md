@@ -1,5 +1,1 @@
-- Update to 26.3.
-- Add support for the following tags:
-  - `invulnerable_time`
-  - `locator_bar_icon`
-  - `post_effects`
+- Update to 26.4.

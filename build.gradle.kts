@@ -4,8 +4,8 @@ plugins {
     alias(libs.plugins.multimod)
 }
 
-group = properties["maven_group"] as String
-version = properties["version"] as String
+group = providers.gradleProperty("maven_group").get()
+version = providers.gradleProperty("version").get()
 
 multimod {
     id = providers.gradleProperty("mod_id")
@@ -17,6 +17,8 @@ multimod {
     minecraft {
         minecraft = libs.minecraft
     }
+
+    resourceConfiguration.defaults()
 
     neoForgeVersion = libs.versions.neoforge
 
